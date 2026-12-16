@@ -16,7 +16,7 @@ Design and simulation of a 32-bit × 256-location True Dual-Port RAM using Veril
 The simulation waveform is available in `waveform.png`.
 
 ## Block Diagram
-The RAM architecture is available in `block_diagram.png`.
+The RAM architecture is available in `scematics.png`.
 
 ## Tools Used
 - Xilinx Vivado
